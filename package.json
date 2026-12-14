@@ -1,0 +1,19 @@
+{
+  "name": "ts-practice-vitest",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "JavaScript and TypeScript interview practice: blank files plus Vitest tests",
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:js": "vitest run src/javascript",
+    "test:ts": "vitest run src/typescript",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0",
+    "vitest": "^3.2.4"
+  }
+}
